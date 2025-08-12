@@ -1,0 +1,4 @@
+hashbrown::raw::RawTable<(String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>)>
+hashbrown::map::HashMap<String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>, RandomState>
+RwLock<HashMap<String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>>>
+Arc<RwLock<HashMap<String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>>>>
