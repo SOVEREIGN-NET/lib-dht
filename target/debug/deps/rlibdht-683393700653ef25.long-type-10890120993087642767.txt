@@ -1,1 +1,0 @@
-Arc<RwLock<HashMap<String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>>>>

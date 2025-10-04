@@ -1,1 +1,0 @@
-Result<RwLockWriteGuard<'_, HashMap<String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>>>, PoisonError<RwLockWriteGuard<'_, HashMap<String, Vec<Box<(dyn for<'a, 'b> Fn(&'a mut RequestEvent<'b>) + Send + 'static)>>>>>>

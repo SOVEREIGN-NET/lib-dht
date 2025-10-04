@@ -1,1 +1,0 @@
-Result<RwLockWriteGuard<'_, HashMap<MessageKey, fn() -> Box<(dyn MethodMessageBase + 'static)>>>, PoisonError<RwLockWriteGuard<'_, HashMap<MessageKey, fn() -> Box<(dyn MethodMessageBase + 'static)>>>>>
